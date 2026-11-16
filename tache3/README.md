@@ -106,7 +106,7 @@ Il s'agit du scan complet du module (étape « Rapport Semgrep complet »), avec
 | | Avant (`main`) | Après (`vulns`) |
 |---|---|---|
 | Alertes | **2** | **12** |
-| Run | [run sur main](https://github.com/KingBrick12/tika/actions/runs/42966158977) | [PR #2](https://github.com/KingBrick12/tika/pull/2/checks) |
+| Run | [run sur main](https://github.com/KingBrick12/tika/actions/runs/42966158977) | [run sur la PR #2](https://github.com/KingBrick12/tika/actions/runs/43780586480) |
 
 **Avant :** 2 alertes `command-injection-process-builder` dans `TesseractOCRParser.java`, aux lignes 507 et 731. Elles sont dans le code d'origine de Tika : Tesseract et ImageMagick sont lancés comme processus externes.
 
